@@ -24,3 +24,5 @@ It is possible to set default options for a controller, or on a specific action:
 *:page_orientation* (default: :portrait) - Other option is :landscape
 
 *:page_size* - can be ["A4", "TABLOID", "B7", ""EXECUTIVE"]. Can also be a custom array such as [275, 326]
+
+I know there are more, but I can't remember them at the moment...
