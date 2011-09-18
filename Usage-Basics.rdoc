@@ -9,4 +9,4 @@ There are two different templates that are supported by prawnto.
  <action name>.pdf.prawn
  <action name>.pdf.prawn_dsl
 
-Check out [prawn vs prawn_dsl] for the difference.
+Check out [[prawn vs prawn_dsl]] for the difference.
