@@ -2,6 +2,6 @@
 
 Welcome to the prawnto wiki. Feel free to contribute!
 
-- Installation
-- Usage
-- Contribute
+1 Installation
+2 Usage
+3 Contribute
