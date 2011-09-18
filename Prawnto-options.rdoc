@@ -15,7 +15,11 @@ It is possible to set default options for a controller, or on a specific action:
 
 == Prawnto options
 
-((*:inline*)) (default: true) - Set to false to to use send as an attachment instead of inline.
-((*filename*)) - The filename that an attached PDF will be sent with.
+*:inline* (default: true) - Set to false to to use send as an attachment instead of inline.
+
+*:filename* - The filename that an attached PDF will be sent with.
 
 == Prawn options
+
+*:page_orientation* (default: :portrait) - Other option is :landscape
+
