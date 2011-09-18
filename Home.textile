@@ -1,4 +1,4 @@
-=== Prawnto Wiki
+h1. Prawnto Wiki
 
 Welcome to the prawnto wiki. Feel free to contribute!
 
