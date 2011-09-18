@@ -2,6 +2,6 @@
 
 Welcome to the prawnto wiki. Feel free to contribute!
 
-<digit> {Installation}[https://github.com/forrest/prawnto/wiki/Installation]
-<digit> Usage
-<digit> Contribute
+<1> {Installation}[https://github.com/forrest/prawnto/wiki/Installation]
+<2> Usage
+<3> Contribute
