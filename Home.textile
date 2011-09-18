@@ -5,3 +5,4 @@ Welcome to the prawnto wiki. Feel free to contribute!
 # [[Installation]]
 # [[Usage Basics]]
 # [[Prawnto Options]]
+# [[prawn vs prawn_to]]
