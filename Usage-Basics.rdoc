@@ -9,7 +9,7 @@ There are two different templates that are supported by prawnto.
  <action name>.pdf.prawn
  <action name>.pdf.prawn_dsl
 
-== .prawn Vs .prawn_dsl
+== .prawn vs .prawn_dsl
 
  "If all those pdf.'s in your template are driving you crazy, and you can't be bothered
  to do a pdf.instance_eval do yourself, then this will do it for you. When you use this 
