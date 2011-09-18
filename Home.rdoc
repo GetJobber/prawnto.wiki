@@ -1,0 +1,7 @@
+=== Prawnto Wiki
+
+Welcome to the prawnto wiki. Feel free to contribute!
+
+<digit> {Installation}[https://github.com/forrest/prawnto/wiki/Installation]
+<digit> Usage
+<digit> Contribute
