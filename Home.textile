@@ -3,5 +3,5 @@ h2. Prawnto Wiki
 Welcome to the prawnto wiki. Feel free to contribute!
 
 # [[Installation]]
-# [[Usage]]
-# Contribute
+# [[Usage Basic]]
+# [[Prawnto Options]]
