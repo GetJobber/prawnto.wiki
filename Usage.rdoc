@@ -1,0 +1,11 @@
+=== Learn Prawn DSL
+
+First of all, this is a wrapper to allow you to use the prawn language to generate PDFs. You will need to read about prawn specifically from <https://github.com/sandal/prawn/wiki/>.
+
+=== Make a View
+
+There are two different templates that are supported by prawnto.
+
+ <action name>.pdf.prawn
+ <action name>.pdf.prawn_dsl
+
