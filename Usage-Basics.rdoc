@@ -4,9 +4,4 @@ First of all, this is a wrapper to allow you to use the prawn language to genera
 
 == Make a View
 
-There are two different templates that are supported by prawnto.
-
  <action name>.pdf.prawn
- <action name>.pdf.prawn_dsl
-
-Check out [[prawn vs prawn_dsl]] for the difference.
