@@ -1,3 +1,5 @@
+If you're using 0.2.x, this is no longer an issue. Using a regular .prawn file without the 'pdf.' calls will work, and you'll still have your instance variables. If you're using a version 0.1.x then read the following.
+
 == .prawn vs .prawn_dsl
 
  "If all those pdf.'s in your template are driving you crazy, and you can't be bothered
