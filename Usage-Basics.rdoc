@@ -8,7 +8,15 @@ First of all, this is a wrapper to allow you to use the prawn language to genera
 
 == Next make a PDF template
 
+With 0.2.0+ 'pdf' is still passed in as a variable so your old templates will continue to work.
+
  <action name>.pdf.prawn
+
+# sample.pdf.prawn ---
+  text "Hello World!"
+  pdf.text "Legacy method works!"
+  text "Instance variables work! @x = #{@x}"
+  text "Helper methods work! #{some_helper}"
 
 ---
 
@@ -17,13 +25,7 @@ First of all, this is a wrapper to allow you to use the prawn language to genera
 
 === As View in Controller
 
-Simply create additional views that end with <code>.pdf.prawn</code> and rails will use the Prawnto template handler to render it properly. The beta has combined the regular <code>.prawn</code> and <code>.prawn_dsl</code> extensions. Now you won't get tired of typing <code>pdf.method</code>, but instance variables get used. There are a number of options available which are detailed in the wiki (or will be soon). 'pdf' is still passed in as a variable so your old templates will continue to work.
- 
-# sample.pdf.prawn ---
-  text "Hello World!"
-  pdf.text "Legacy method works!"
-  text "Instance variables work! @x = #{@x}"
-  text "Helper methods work! #{some_helper}"
+Simply create additional views that end with <code>.pdf.prawn</code> and rails will use the Prawnto template handler to render it properly. The beta has combined the regular <code>.prawn</code> and <code>.prawn_dsl</code> extensions. Now you won't get tired of typing <code>pdf.method</code>, but instance variables get used. There are a number of options available which are detailed in the wiki (or will be soon).
 
 === As Attachment to Email
 
