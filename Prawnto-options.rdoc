@@ -21,8 +21,17 @@ It is possible to set default options for a controller, or on a specific action:
 
 == Prawn options
 
+Add under the key *:prawn*
+
+  class InvoicesController < ApplicationController
+    prawnto :prawn => { :page_size => 'A4', :margin => 20 }
+  end
+
+
 *:page_layout* (default: :portrait) - Other option is :landscape
 
 *:page_size* - can be ["A4", "TABLOID", "B7", ""EXECUTIVE"]. Can also be a custom array such as [275, 326]
+
+*:margin* - can be a single number (20).  Or a 4 element array such as [10, 20, 10, 20]. CSS style like with [margin-top, margin-right, margin-bottom, margin-left]
 
 I know there are more, but I can't remember them at the moment...
