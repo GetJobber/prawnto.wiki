@@ -27,6 +27,28 @@ With 0.2.0+ 'pdf' is still passed in as a variable so your old templates will co
 
 Simply create additional views that end with <code>.pdf.prawn</code> and rails will use the Prawnto template handler to render it properly. The beta has combined the regular <code>.prawn</code> and <code>.prawn_dsl</code> extensions. Now you won't get tired of typing <code>pdf.method</code>, but instance variables get used. There are a number of options available which are detailed in the wiki (or will be soon).
 
+=== As a Downloadable File from a Controller
+You can specify a filename and that that the pdf should not be inline:
+
+   class InvoicesController
+      def show
+        respond_to do |format|
+          format.pdf do
+            format.pdf { prawnto filename: "Invoice #{@invoice.number}", :inline => false }
+          end
+        end
+      end
+    end
+
+Since Rails calls render on the show view (in this case) by default the controller will initiate a file download.  If you want to specify the view differently you could do the following which will use the invoices/show view instead of other/show:
+
+   def OtherController < ApplicationController
+      def show
+       prawnto inline: false, filename: "Invoice #{@invoice.number}" 
+       render "invoices/show.pdf"
+      end
+    end
+
 === As Attachment to Email
 
 You can render PDF's as an attachment to an email very simply with Prawnto.
