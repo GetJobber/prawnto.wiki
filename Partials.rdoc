@@ -6,4 +6,4 @@ You can render a partial with:
 
 It accepts an optional prawn_object at the end. This is the object which will replace the pdf object and all calls will hang off of. The partial will share all instance variables with the main view.
 
-((*Gotchas:*)) Just like Rails, don't include the leading underscore, when referencing the partial. Unlike Rails, you always have to provide the path from app/views/. Even if the partial is in the same folder as the current view. 
+*Gotchas:* Just like Rails, don't include the leading underscore, when referencing the partial. Unlike Rails, you always have to provide the path from app/views/. Even if the partial is in the same folder as the current view. 
